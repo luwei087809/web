@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Lab</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#10141e;color:#e8eefc}
+body{margin:0;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#203653 0%,#10141e 65%)}
+main{box-sizing:border-box;width:min(90%,540px);padding:38px 28px;text-align:center;border:1px solid #ffffff20;border-radius:24px;background:#151d2c;box-shadow:0 24px 80px #0006}
+h1{font-size:clamp(32px,8vw,52px);margin:16px 0}
+.badge{color:#84e5bb;font-size:13px;letter-spacing:1px}
+p{color:#aebed7;line-height:1.7}
+button{padding:14px 26px;border:0;border-radius:12px;background:#8dbbff;color:#10203a;font:600 16px system-ui;cursor:pointer;touch-action:manipulation}
+#status{min-height:26px;color:#84e5bb}
+</style>
+</head>
+<body><main><div class="badge">● WEB LAB</div><h1>网页实验室</h1><p>这是一个静态网页托管测试。点击下方按钮验证 JavaScript 交互。</p><button id="test">测试交互</button><p id="status" aria-live="polite">等待测试</p></main>
+<script>
+let count=0;
+document.querySelector('#test').addEventListener('click',()=>{document.querySelector('#status').textContent='交互正常 · '+(++count)+' 次点击';});
+</script></body></html>
